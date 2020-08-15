@@ -1,4 +1,4 @@
-<p align=center><h1>Universidad Técnica Particular de Loja</h1></p>
+<h1 style="text-align:center">Universidad Técnica Particular de Loja</h1>
 <p align=center>
 <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/escudo_utpl.png">
 </p>
