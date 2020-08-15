@@ -13,7 +13,9 @@ permiten asignar cada UPM del país en una de las categorías llamadas “estrat
 
 Por lo tanto mediante esta discriminación de la población ecuatoriana mediante la creación de muestras, se puede obtener una cantidad de datos suficientemente grande para poder inferir la situación en ciertas áreas del Ecuador, por ejemplo varios de los datos obtenidos mediante la generación de esta encuesta se traducen al formato .csv (Comma Separated Values o CSV) para su fácil manejo y poder de esta manera compartirlo con otras instituciones mediante el Ministerio de Educación.
 
-Gracias a este mecanismo hemos podido tener acceso a mas de  600 000 datos de personas encuestadas por el INEC con la encuesta ENEMDU, con esta información guardada en un archivo con formato CSV podemos hacer un Análisis Exploratorio de Datos o EDA por su siglas en inglés. Este EDA se va a realizar conforme los conocimientos adquiridos en el curso de Programación Avanzada en el lenguaje de programación Scala conjunto con el conocimiento del DSL para el mismo lenguaje el cual integra ayuda para el manejo de información del lenguaje SQL.
+Gracias a este mecanismo hemos podido tener acceso a mas de  600 000 datos de personas encuestadas por el INEC con la encuesta ENEMDU, con esta información guardada en un archivo con formato CSV podemos hacer un Análisis Exploratorio de Datos o EDA por su siglas en inglés. 
+
+Este EDA se va a realizar conforme los conocimientos adquiridos en el curso de Programación Avanzada en el lenguaje de programación Scala conjunto con el conocimiento del DSL para el mismo lenguaje el cual integra ayuda para el manejo de información del lenguaje SQL.
 
 ### Características
 * **Nombre de la operación:** Encuesta Nacional de Empleo, Desempleo y Subempleo
