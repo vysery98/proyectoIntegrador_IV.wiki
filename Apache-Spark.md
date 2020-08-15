@@ -66,7 +66,7 @@ La documentación respectiva respecto a Spark la podemos encontrar desde su [pá
 
 ![](https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/images/installSpark.PNG?raw=true)
 
-Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algún versión que contenga la palabra **preview** ya que son versiones de prueba y puede no ser muy estable. Adicionalmente se debe elergir el paquete y podemos proceder al link generado según las especificaciones brindadas donde nos redirigirá al sitio web con el archivo a descargar.
+Se deberá seleccionar la versión de su lanzamiento, recomendamos no usar algún versión que contenga la palabra **preview** ya que son versiones de prueba y puede no ser muy estable. Adicionalmente se debe elegir el paquete y podemos proceder al link generado según las especificaciones brindadas donde nos redirigirá al sitio web con el archivo a descargar.
 
 #### Ejecución
 
@@ -124,7 +124,7 @@ Para el presente proyecto se emplea principalmente el lenguaje de programación 
         StructField("factor_expansion", DoubleType, true)
     ));`
 
-3. Leemos el dataset, indicando que tiene encabezado y el delimitador dentro de `.option`, indicamos el directorio de nuestro dataset dentro de `.csv` debido a que el dataset es un archivo separado por comas (csv) y lo relacionamos con el esquema mediante `.schema` indicando aqui el nombre de la variable que le asignamos previamente
+3. Leemos el dataset, indicando que tiene encabezado y el delimitador dentro de `.option`, indicamos el directorio de nuestro dataset dentro de `.csv` debido a que el dataset es un archivo separado por comas (csv) y lo relacionamos con el esquema mediante `.schema` indicando aquí el nombre de la variable que le asignamos previamente
 
 `val data = spark
           .read
