@@ -1,12 +1,11 @@
-<h1 text-align: center>Universidad Técnica Particular de Loja</h1>
-<p align=center>
-<img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/escudo_utpl.png">
+<p align="center">
+  <img src=https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-color.jpg />
 </p>
 
 ## Integrantes
 * ### Jorge Efrén Flores Ordóñez
 * ### Luis Fernando Quizhpe Espinosa
-* ### Santiago David García Jaen
+* ### Santiago David García Jaén
 
 ***
 
