@@ -1,4 +1,4 @@
-# _Bienvenidos a la wiki del repositorio proyectoIntegrador_IV!_
+# _Bienvenidos a la wiki del repositorio proyectoIntegrador_IV_
 
 El presente proyecto fue realizado en base al dataset sobre la **Encuesta Nacional de Empleo, Desempleo y Subempleo (ENEMDU)**, obtenido del **Instituto Nacional de Estadísticas y Censos (INEC)**
 
