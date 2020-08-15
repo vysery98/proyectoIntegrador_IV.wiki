@@ -1,4 +1,6 @@
+<p align=center>
 # Universidad Técnica Particular de Loja
+</p>
 <p align=center>
 <img src="https://github.com/Jorgeflowers18/proyectoPAvanzada/blob/master/imagesWiki/escudo_utpl.png">
 </p>
